@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dakar Découverte - Accueil</title>
+  <!-- Importation de Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-yellow-50 text-slate-800 font-sans flex flex-col min-h-screen">
+
+  <!-- ================= BARRE DE NAVIGATION (HEADER) ================= -->
+  <header class="bg-emerald-800 text-white shadow-md">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <!-- Logo / Titre du site -->
+      <a href="index.html" class="text-2xl font-bold tracking-wide hover:text-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-300 rounded px-1">
+        Dakar Découverte
+      </a>
+
+      <!-- Menu de navigation -->
+      <nav class="flex flex-wrap justify-center gap-4 text-sm sm:text-base font-medium">
+        <a href="index.html" class="text-amber-300 border-b-2 border-amber-300 pb-1">
+          Accueil
+        </a>
+        <a href="lieux.html" class="hover:text-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-300 rounded px-2 py-1 transition">
+          Liste des lieux
+        </a>
+        <a href="proposer.html" class="bg-amber-500 text-slate-900 font-semibold px-4 py-1.5 rounded-lg hover:bg-amber-400 focus:outline-none focus:ring-2 focus:ring-white transition">
+          Proposer un lieu
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= CONTENU PRINCIPAL ================= -->
+  <main class="flex-grow">
+
+    <!-- Section 1 : Bannière d'accueil (Présentation de l'application) -->
+    <section class="bg-gradient-to-r from-emerald-700 to-teal-600 text-white py-16 px-4">
+      <div class="max-w-4xl mx-auto text-center">
+        <h1 class="text-3xl sm:text-5xl font-extrabold mb-4 leading-tight">
+          Explorez les merveilles de la région de Dakar
+        </h1>
+        <p class="text-base sm:text-lg text-emerald-100 mb-8 max-w-2xl mx-auto">
+          Dakar Découverte guide les habitants et les visiteurs à travers les meilleurs lieux culturels, espaces de loisirs, sites naturels et bonnes adresses de restauration de la capitale sénégalaise.
+        </p>
+
+        <!-- Boutons d'action principaux (Flexbox) -->
+        <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+          <a href="lieux.html" class="w-full sm:w-auto bg-amber-500 text-slate-900 font-bold px-6 py-3 rounded-lg shadow hover:bg-amber-400 focus:outline-none focus:ring-4 focus:ring-amber-300 transition">
+            Découvrir tous les lieux
+          </a>
+          <a href="proposer.html" class="w-full sm:w-auto bg-white text-emerald-800 font-bold px-6 py-3 rounded-lg shadow hover:bg-slate-100 focus:outline-none focus:ring-4 focus:ring-white transition">
+            + Proposer une adresse
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2 : Catégories rapides -->
+    <section class="max-w-6xl mx-auto px-4 py-10">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+          <span class="text-emerald-700 font-bold block text-lg">Culture</span>
+          <span class="text-xs text-slate-500">Musées & Monuments</span>
+        </div>
+        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+          <span class="text-emerald-700 font-bold block text-lg">Nature</span>
+          <span class="text-xs text-slate-500">Îles, Lacs & Plages</span>
+        </div>
+        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+          <span class="text-emerald-700 font-bold block text-lg">Loisirs</span>
+          <span class="text-xs text-slate-500">Parcs & Sorties</span>
+        </div>
+        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+          <span class="text-emerald-700 font-bold block text-lg">Restauration</span>
+          <span class="text-xs text-slate-500">Saveurs locales</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3 : Lieux mis en avant (Grille responsive) -->
+    <section class="max-w-6xl mx-auto px-4 pb-16">
+      <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-8 gap-2">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-800">Lieux à la une</h2>
+          <p class="text-slate-600 text-sm">Une sélection d'incontournables à visiter à Dakar</p>
+        </div>
+        <a href="lieux.html" class="text-emerald-700 font-semibold hover:text-emerald-900 hover:underline focus:outline-none focus:ring-2 focus:ring-emerald-600 rounded px-1">
+          Voir toute la liste &rarr;
+        </a>
+      </div>
+
+      <!-- Grille CSS : 1 colonne sur mobile, 2 sur tablette, 3 sur ordinateur -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Carte 1 : Île de Gorée -->
+        <article class="bg-white rounded-xl shadow-md overflow-hidden border border-slate-200 flex flex-col">
+          <img
+            src="goree.jpg"
+            alt="Île de Gorée"
+            class="w-full h-48 object-cover"
+          >
+          <div class="p-5 flex flex-col flex-grow">
+            <div class="flex justify-between items-center mb-2">
+              <span class="text-xs font-semibold uppercase tracking-wider bg-emerald-100 text-emerald-800 px-2.5 py-0.5 rounded-full">
+                Culture
+              </span>
+              <span class="text-xs text-slate-500">Au large de Dakar</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-800 mb-2">Île de Gorée</h3>
+            <p class="text-slate-600 text-sm mb-4 flex-grow">
+              Île historique classée au patrimoine mondial de l'UNESCO, connue pour la Maison des Esclaves et ses ruelles colorées.
+            </p>
+            <a href="detail.html" class="inline-block text-center w-full bg-emerald-700 text-white font-medium py-2 px-4 rounded-lg hover:bg-emerald-800 focus:outline-none focus:ring-2 focus:ring-emerald-500 transition">
+               Voir plus
+            </a>
+          </div>
+        </article>
+
+        <!-- Carte 2 : Monument de la Renaissance Africaine -->
+        <article class="bg-white rounded-xl shadow-md overflow-hidden border border-slate-200 flex flex-col">
+          <img
+            src="monument.jpg"
+            alt="Monument de la Renaissance Africaine"
+            class="w-full h-48 object-cover"
+          >
+          <div class="p-5 flex flex-col flex-grow">
+            <div class="flex justify-between items-center mb-2">
+              <span class="text-xs font-semibold uppercase tracking-wider bg-emerald-100 text-emerald-800 px-2.5 py-0.5 rounded-full">
+                Culture
+              </span>
+              <span class="text-xs text-slate-500">Ouakam, Dakar</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-800 mb-2">Monument de la Renaissance</h3>
+            <p class="text-slate-600 text-sm mb-4 flex-grow">
+              Statue monumentale de 52 mètres perchée sur l'une des collines des Mamelles offrant une vue panoramique sur l'océan.
+            </p>
+            <a href="detail.html" class="inline-block text-center w-full bg-emerald-700 text-white font-medium py-2 px-4 rounded-lg hover:bg-emerald-800 focus:outline-none focus:ring-2 focus:ring-emerald-500 transition">
+               Voir plus
+            </a>
+          </div>
+        </article>
+
+        <!-- Carte 3 : Lac Rose (Lac Retba) -->
+        <article class="bg-white rounded-xl shadow-md overflow-hidden border border-slate-200 flex flex-col">
+          <img
+            src="lac_rose.webp"
+            alt="Lac Rose"
+            class="w-full h-48 object-cover"
+          >
+          <div class="p-5 flex flex-col flex-grow">
+            <div class="flex justify-between items-center mb-2">
+              <span class="text-xs font-semibold uppercase tracking-wider bg-teal-100 text-teal-800 px-2.5 py-0.5 rounded-full">
+                Nature
+              </span>
+              <span class="text-xs text-slate-500">Niaga, Région de Dakar</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-800 mb-2">Lac Rose (Lac Retba)</h3>
+            <p class="text-slate-600 text-sm mb-4 flex-grow">
+              Célèbre lagune aux eaux rosées riches en sel, entourée de dunes de sable et idéale pour les balades en plein air.
+            </p>
+            <a href="detail.html" class="inline-block text-center w-full bg-emerald-700 text-white font-medium py-2 px-4 rounded-lg hover:bg-emerald-800 focus:outline-none focus:ring-2 focus:ring-emerald-500 transition">
+              Voir plus
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= PIED DE PAGE (FOOTER) ================= -->
+  <footer class="bg-emerald-900 text-slate-300 py-6 px-4 text-center text-sm">
+    <p>&copy; 2026 Dakar Découverte — Albertina Elaine Djata</p>
+  </footer>
+
+</body>
+</html>
