@@ -29,7 +29,7 @@ Présentation de l'application, accès vers la liste des lieux et le formulaire 
 
 ![Capture de la page d'accueil](captures/accueil1.png)
 ![Capture de la page d'accueil](captures/accueil2.png)
-![Capture de la page d'accueil](captures/accueil13.png)
+![Capture de la page d'accueil](captures/accueil3.png)
 
 ### Page liste des lieux (`lieux.html`)
 Affichage des lieux sous forme de cartes avec accès à la fiche détaillée.
