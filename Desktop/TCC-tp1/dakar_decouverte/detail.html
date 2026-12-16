@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dakar Découverte - Fiche détaillée : Île de Gorée</title>
+  <!-- Lien vers le fichier CSS généré par Tailwind CLI -->
+  <link rel="stylesheet" href="./output.css">
+</head>
+<body class="bg-yellow-50 text-slate-800 font-sans flex flex-col min-h-screen">
+
+  <!-- ================= BARRE DE NAVIGATION (HEADER) ================= -->
+  <header class="bg-emerald-800 text-white shadow-md">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <!-- Logo / Titre du site -->
+      <a href="index.html" class="text-2xl font-bold tracking-wide hover:text-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-300 rounded px-1">
+        Dakar Découverte
+      </a>
+
+      <!-- Menu de navigation -->
+      <nav class="flex flex-wrap justify-center gap-4 text-sm sm:text-base font-medium">
+        <a href="index.html" class="hover:text-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-300 rounded px-2 py-1 transition">
+          Accueil
+        </a>
+        <a href="lieux.html" class="text-amber-300 border-b-2 border-amber-300 pb-1">
+          Liste des lieux
+        </a>
+        <a href="proposer.html" class="bg-amber-500 text-slate-900 font-semibold px-4 py-1.5 rounded-lg hover:bg-amber-400 focus:outline-none focus:ring-2 focus:ring-white transition">
+          Proposer un lieu
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= CONTENU PRINCIPAL ================= -->
+  <main class="flex-grow max-w-5xl w-full mx-auto px-4 py-10">
+
+    <!-- Bouton de retour à la liste (en haut pour un accès rapide) -->
+    <div class="mb-6">
+      <a
+        href="lieux.html"
+        class="inline-flex items-center gap-2 text-emerald-800 font-semibold bg-white border border-emerald-200 px-4 py-2 rounded-lg shadow-sm hover:bg-emerald-50 hover:border-emerald-400 focus:outline-none focus:ring-2 focus:ring-emerald-600 transition"
+      >
+        <span>&larr;</span>
+        <span>Retour à la liste des lieux</span>
+      </a>
+    </div>
+
+    <!-- Carte principale de la fiche détaillée -->
+    <article class="bg-white rounded-2xl shadow-md border border-slate-200 overflow-hidden">
+
+      <!-- Disposition en grille : 1 colonne sur mobile, 2 colonnes sur grand écran -->
+      <div class="grid grid-cols-1 lg:grid-cols-2">
+
+        <!-- Colonne gauche : Image du lieu -->
+        <div class="h-64 sm:h-80 lg:h-full">
+          <img
+            src="goree.jpg"
+            alt="Vue de l'Île de Gorée à Dakar"
+            class="w-full h-full object-cover"
+          >
+        </div>
+
+        <!-- Colonne droite : Informations détaillées -->
+        <div class="p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <!-- Catégorie et localisation -->
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <span class="text-xs font-semibold uppercase tracking-wider bg-emerald-100 text-emerald-800 px-3 py-1 rounded-full">
+                Culture
+              </span>
+              <span class="text-sm text-slate-500 font-medium">
+                Île de Gorée, Dakar (accès en chaloupe depuis la gare maritime)
+              </span>
+            </div>
+
+            <!-- Nom du lieu -->
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-4">
+              Île de Gorée
+            </h1>
+
+            <!-- Description complète -->
+            <div class="space-y-3 text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+              <p>
+                Située à environ trois kilomètres au large de Dakar, l'Île de Gorée est un haut lieu d'histoire et de mémoire inscrit au patrimoine mondial de l'UNESCO.
+              </p>
+              <p>
+                Sans voitures, l'île séduit par ses maisons coloniales aux façades colorées, ses ruelles fleuries, ses ateliers d'artistes, la Maison des Esclaves et le fort d'Estrées offrant une vue panoramique sur l'océan Atlantique.
+              </p>
+            </div>
+
+            <!-- Bloc des horaires -->
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 mb-6">
+              <h2 class="text-sm font-bold uppercase tracking-wide text-slate-800 mb-2">
+                Horaires et indications de visite
+              </h2>
+              <ul class="text-sm text-slate-600 space-y-1">
+                <li><strong class="text-slate-800">Accès à l'île :</strong> Tous les jours (rotations régulières de chaloupes selon la météo et la marée).</li>
+                <li><strong class="text-slate-800">Musées et sites culturels :</strong> Généralement ouverts du mardi au dimanche, de 09h00 à 18h00 (horaires susceptibles de varier selon les jours fériés).</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Zone d'actions en bas de fiche -->
+          <div class="pt-4 border-t border-slate-100 flex flex-col sm:flex-row gap-3 justify-between items-center">
+            <a
+              href="lieux.html"
+              class="w-full sm:w-auto text-center bg-emerald-700 text-white font-semibold px-5 py-2.5 rounded-lg hover:bg-emerald-800 focus:outline-none focus:ring-2 focus:ring-emerald-500 transition"
+            >
+              &larr; Retour à la liste
+            </a>
+            <a
+              href="proposer.html"
+              class="w-full sm:w-auto text-center text-emerald-800 font-semibold px-4 py-2.5 rounded-lg border border-emerald-700 hover:bg-emerald-50 focus:outline-none focus:ring-2 focus:ring-emerald-600 transition"
+            >
+              Proposer un autre lieu
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+    </article>
+
+  </main>
+
+  <!-- ================= PIED DE PAGE (FOOTER) ================= -->
+  <footer class="bg-emerald-900 text-slate-300 py-6 px-4 text-center text-sm">
+    <p>&copy; 2026 Dakar Découverte — Albertina Elaine Djata</p>
+  </footer>
+
+</body>
+</html>
