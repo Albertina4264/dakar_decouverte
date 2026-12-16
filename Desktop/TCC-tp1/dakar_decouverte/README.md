@@ -37,3 +37,9 @@ Affichage des lieux sous forme de cartes avec accès à la fiche détaillée.
 ![Capture de la page liste des lieux](captures/lieux1.png)
 ![Capture de la page liste des lieux](captures/lieux2.png)
 ![Capture de la page liste des lieux](captures/lieux3.png)
+
+### Page des details d'un lieu (`lieux.html`)
+Fiche détaillée d’un lieu, chaque lieu possède une fiche accessible depuis la liste.
+
+![Capture de la page des details](captures/detail1.png)
+![Capture de la page des details](captures/detail2.png)
