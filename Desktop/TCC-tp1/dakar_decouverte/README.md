@@ -43,3 +43,9 @@ Fiche détaillée d’un lieu, chaque lieu possède une fiche accessible depuis 
 
 ![Capture de la page des details](captures/detail1.png)
 ![Capture de la page des details](captures/detail2.png)
+
+### Page de proposer un lieu (`proposer.html`)
+Formulaire responsive permettant aux utilisateurs de proposer un nouveau lieu à Dakar.
+
+![Capture de la page de proposition d'un lieu](captures/proposer.png)
+![Capture de la page de proposition d'un lieu](captures/proposer2.png)
