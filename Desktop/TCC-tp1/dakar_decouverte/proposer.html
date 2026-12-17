@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dakar Découverte - Proposer un lieu</title>
+  <!-- Lien vers le fichier CSS généré par Tailwind CLI -->
+  <link rel="stylesheet" href="./output.css">
+</head>
+<body class="bg-yellow-50 text-slate-800 font-sans flex flex-col min-h-screen">
+
+  <!-- ================= BARRE DE NAVIGATION (HEADER) ================= -->
+  <header class="bg-emerald-800 text-white shadow-md">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <!-- Logo / Titre du site -->
+      <a href="index.html" class="text-2xl font-bold tracking-wide hover:text-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-300 rounded px-1">
+        Dakar Découverte
+      </a>
+
+      <!-- Menu de navigation -->
+      <nav class="flex flex-wrap justify-center gap-4 text-sm sm:text-base font-medium">
+        <a href="index.html" class="hover:text-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-300 rounded px-2 py-1 transition">
+          Accueil
+        </a>
+        <a href="lieux.html" class="hover:text-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-300 rounded px-2 py-1 transition">
+          Liste des lieux
+        </a>
+        <a href="proposer.html" class="bg-amber-400 text-slate-900 font-semibold px-4 py-1.5 rounded-lg focus:outline-none focus:ring-2 focus:ring-white transition">
+          Proposer un lieu
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= CONTENU PRINCIPAL ================= -->
+  <main class="flex-grow max-w-4xl w-full mx-auto px-4 py-10">
+
+    <!-- En-tête de la page -->
+    <div class="mb-8">
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-800 mb-2">
+        Proposer un nouveau lieu
+      </h1>
+      <p class="text-slate-600">
+        Partagez une adresse culturelle, naturelle, de loisirs ou de restauration à Dakar pour enrichir Dakar Découverte.
+      </p>
+    </div>
+
+    <!-- Formulaire de proposition -->
+    <form action="#" method="post" class="bg-white rounded-2xl shadow-md border border-slate-200 p-6 sm:p-8 space-y-6">
+
+      <!-- Grille 2 colonnes sur écran moyen/grand pour Nom et Catégorie -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Champ 1 : Nom du lieu -->
+        <div>
+          <label for="nom" class="block text-sm font-semibold text-slate-700 mb-2">
+            Nom du lieu <span class="text-red-600">*</span>
+          </label>
+          <input
+            type="text"
+            id="nom"
+            name="nom"
+            required
+            placeholder="Ex. : Corniche des Almadies"
+            class="w-full px-4 py-2.5 border border-slate-300 rounded-lg text-sm text-slate-800 placeholder-slate-400 hover:border-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-600 focus:border-emerald-600 transition"
+          >
+        </div>
+
+        <!-- Champ 2 : Catégorie -->
+        <div>
+          <label for="categorie" class="block text-sm font-semibold text-slate-700 mb-2">
+            Catégorie <span class="text-red-600">*</span>
+          </label>
+          <select
+            id="categorie"
+            name="categorie"
+            required
+            class="w-full px-4 py-2.5 border border-slate-300 rounded-lg text-sm text-slate-800 bg-white hover:border-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-600 focus:border-emerald-600 transition"
+          >
+            <option value="">Sélectionnez une catégorie</option>
+            <option value="Culture">Culture</option>
+            <option value="Nature">Nature</option>
+            <option value="Loisirs">Loisirs</option>
+            <option value="Restauration">Restauration</option>
+          </select>
+        </div>
+
+      </div>
+
+      <!-- Grille 2 colonnes pour Adresse/Zone et Horaires -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Champ 3 : Adresse ou zone -->
+        <div>
+          <label for="adresse" class="block text-sm font-semibold text-slate-700 mb-2">
+            Adresse ou zone <span class="text-red-600">*</span>
+          </label>
+          <input
+            type="text"
+            id="adresse"
+            name="adresse"
+            required
+            placeholder="Ex. : Les Almadies, Dakar"
+            class="w-full px-4 py-2.5 border border-slate-300 rounded-lg text-sm text-slate-800 placeholder-slate-400 hover:border-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-600 focus:border-emerald-600 transition"
+          >
+        </div>
+
+        <!-- Champ 4 : Horaires ou indication -->
+        <div>
+          <label for="horaires" class="block text-sm font-semibold text-slate-700 mb-2">
+            Horaires ou indication <span class="text-red-600">*</span>
+          </label>
+          <input
+            type="text"
+            id="horaires"
+            name="horaires"
+            required
+            placeholder="Ex. : Ouvert tous les jours, 08h00 - 22h00"
+            class="w-full px-4 py-2.5 border border-slate-300 rounded-lg text-sm text-slate-800 placeholder-slate-400 hover:border-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-600 focus:border-emerald-600 transition"
+          >
+        </div>
+
+      </div>
+
+      <!-- Champ 5 : Adresse d'image facultative -->
+      <div>
+        <label for="image" class="block text-sm font-semibold text-slate-700 mb-2">
+          Adresse de l'image <span class="text-xs font-normal text-slate-500">(facultatif)</span>
+        </label>
+        <input
+          type="url"
+          id="image"
+          name="image"
+          placeholder="https://exemple.com/image-lieu.jpg ou nom-fichier.jpg"
+          class="w-full px-4 py-2.5 border border-slate-300 rounded-lg text-sm text-slate-800 placeholder-slate-400 hover:border-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-600 focus:border-emerald-600 transition"
+        >
+        <p class="text-xs text-slate-500 mt-1">
+          Vous pouvez laisser ce champ vide si vous n'avez pas encore d'URL d'image.
+        </p>
+      </div>
+
+      <!-- Champ 6 : Description -->
+      <div>
+        <label for="description" class="block text-sm font-semibold text-slate-700 mb-2">
+          Description <span class="text-red-600">*</span>
+        </label>
+        <textarea
+          id="description"
+          name="description"
+          rows="4"
+          required
+          placeholder="Décrivez brièvement le lieu, son ambiance ou ce qu'on peut y découvrir..."
+          class="w-full px-4 py-2.5 border border-slate-300 rounded-lg text-sm text-slate-800 placeholder-slate-400 hover:border-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-600 focus:border-emerald-600 transition"
+        ></textarea>
+      </div>
+
+      <!-- Boutons d'action en Flexbox -->
+      <div class="pt-4 border-t border-slate-100 flex flex-col sm:flex-row justify-end gap-3">
+        <a
+          href="lieux.html"
+          class="w-full sm:w-auto text-center px-5 py-2.5 rounded-lg border border-slate-300 text-slate-700 font-medium hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-slate-400 transition"
+        >
+          Annuler
+        </a>
+        <button
+          type="reset"
+          class="w-full sm:w-auto text-center px-5 py-2.5 rounded-lg border border-amber-500 text-amber-700 font-medium hover:bg-amber-50 focus:outline-none focus:ring-2 focus:ring-amber-400 transition"
+        >
+          Réinitialiser
+        </button>
+        <button
+          type="submit"
+          class="w-full sm:w-auto text-center px-6 py-2.5 rounded-lg bg-emerald-700 text-white font-semibold shadow hover:bg-emerald-800 focus:outline-none focus:ring-2 focus:ring-emerald-500 transition"
+        >
+          Envoyer la proposition
+        </button>
+      </div>
+
+    </form>
+
+  </main>
+
+  <!-- ================= PIED DE PAGE (FOOTER) ================= -->
+  <footer class="bg-emerald-900 text-slate-300 py-6 px-4 text-center text-sm">
+    <p>&copy; 2026 Dakar Découverte — Albertina Elaine Djata</p>
+  </footer>
+
+</body>
+</html>
